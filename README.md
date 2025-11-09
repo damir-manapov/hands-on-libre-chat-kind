@@ -132,6 +132,18 @@ kubectl config get-contexts
 kubectl config use-context kind-librechat
 ```
 
+### 8. Reset Cluster
+
+To reset the cluster (delete and recreate):
+
+```bash
+# Delete the existing cluster
+kind delete cluster --name librechat
+
+# Recreate the cluster
+kind create cluster --name librechat
+```
+
 ## Project Structure
 
 ```
